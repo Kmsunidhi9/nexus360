@@ -1,0 +1,37 @@
+[
+  {
+    "id": "total-revenue",
+    "title": "Total Revenue",
+    "category": "sales",
+    "type": "kpi",
+    "dataSource": "sales.summary",
+    "metric": "totalRevenue",
+    "format": "currency",
+    "defaultLayout": {
+      "w": 3,
+      "h": 2,
+      "minW": 2,
+      "minH": 2
+    },
+    "filters": [
+      "dateRange",
+      "region",
+      "store"
+    ]
+  },
+  {
+    "id": "sales-trend",
+    "title": "Sales Trend",
+    "category": "sales",
+    "type": "line",
+    "dataSource": "sales.trend",
+    "xKey": "date",
+    "yKey": "revenue",
+    "defaultLayout": {
+      "w": 6,
+      "h": 4,
+      "minW": 3,
+      "minH": 3
+    }
+  }
+]
